@@ -6,6 +6,6 @@ Welcome to the connecting-people-realtime-web-app wiki!
 * 🔌 [Testen]()
 
 ## Navigeer door deze Repository heen.
-* 💻 [Code]()
-* ❌ [Issues]()
-* 🧾 [Github Projects]()
+* 💻 [Code](https://github.com/Finnvb/connecting-people-realtime-web-app)
+* ❌ [Issues](https://github.com/Finnvb/connecting-people-realtime-web-app/issues)
+* 🧾 [Github Projects](https://github.com/Finnvb/connecting-people-realtime-web-app/projects/1)
