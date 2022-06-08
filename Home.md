@@ -1,6 +1,6 @@
 Welcome to the connecting-people-realtime-web-app wiki!
 
-* 📐 [Ontwerp]()
+* 📐 [Ontwerp](https://github.com/Finnvb/connecting-people-realtime-web-app/wiki/Ontwerp)
 * 👀 [Analyse]()
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
