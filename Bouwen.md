@@ -1,3 +1,5 @@
 # De bouwfase
 
 Ik begon met het opzetten van een node applicatie. Voor dit project heb ik de volgende dependencies geinstalleerd:`express`, `nodemon` en `Socket.io`. Express is een framework dat toegang geeft tot tal van features voor het bouwen van web of mobiele applicaties. Express heb ik gebruikt voor het creëren van een server omgeving. Nodemon is een handige tool dat ervoor zorgt dat je niet telkens de server moet resetten als je aanpassingen hebt gemaakt in de code. Met nodemon wordt de express server automatisch gereset zodra je de code opslaat. En Socket.IO is een library waarmee je events zoals berichten kunt sturen tussen de server en de client. Het is gebouwd bovenop de WebSocket protocol.
+
+Met Socket.io is er een chatomgeving gecreëerd waarmee je kunt chatten met andere gebruikers die op dat moment aanwezig zijn. Je begint door via een prompt je naam in te vullen. In de chat zie je dan dat je verbonden bent. Je ziet ook wanneer gebruikers disconnecten. Ook kun je het totaal aantal aanwezige gebruikers zien.
